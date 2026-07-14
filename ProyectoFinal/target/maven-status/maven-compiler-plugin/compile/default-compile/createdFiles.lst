@@ -1,0 +1,12 @@
+com\mycompany\proyectofinal\principal\Main.class
+dominio\SistemaArchivos.class
+dominio\Carpeta.class
+dominio\Archivo.class
+estructuras\Nodo.class
+estructuras\ListaEnlazada.class
+com\mycompany\proyectofinal\principal\TestAlgoritmos.class
+estructuras\Cola.class
+com\mycompany\proyectofinal\principal\Consola.class
+com\mycompany\proyectofinal\principal\TestEstructuras.class
+com\mycompany\proyectofinal\principal\TestNavegacion.class
+estructuras\Pila.class
